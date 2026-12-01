@@ -92,7 +92,7 @@ class Event:
 events = {
     "BSS": {"month": 3, "day": 25, "duration": 7},
     "PD": {"month": 6, "day": 23, "duration": 4},
-    "PBDD": {"month": 10, "day": 7, "duration": 2},
+    "PBDD": {"month": 10, "day": 6, "duration": 2},
     "BFCM": {
         "month": 11,
         "day": get_month_day(11, current_year, 4, order="last"),

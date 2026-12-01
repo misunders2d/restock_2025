@@ -235,3 +235,6 @@ def compare_events():
         event1_result.to_excel(writer, sheet_name="pd2025", index=False)
         event2_result.to_excel(writer, sheet_name="pd2026", index=False)
         asin_template.to_excel(writer, sheet_name="full template", index=False)
+
+if __name__ == "__main__":
+    push_restock_to_bq()
