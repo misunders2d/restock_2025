@@ -18,7 +18,8 @@ from restock_utils import (
 )
 from utils_misc import create_column_formatting
 
-STANDARD_DAYS_OF_SALE = 49
+WEEKS_OF_SALE = 4
+STANDARD_DAYS_OF_SALE = 7*WEEKS_OF_SALE
 
 max_date = None
 include_events: bool = False
