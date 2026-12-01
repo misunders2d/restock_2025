@@ -547,8 +547,8 @@ wheels = [
 
 [[package]]
 name = "helper-modules"
-version = "0.1.56"
-source = { git = "https://github.com/misunders2d/helper-modules.git?rev=master#2af9e09fd984917a7f4622b0e0a2fb2aaf1b7f61" }
+version = "0.1.58"
+source = { git = "https://github.com/misunders2d/helper-modules.git?rev=master#2440c784ac4c3b14594753df79325b1797ca513a" }
 dependencies = [
     { name = "customtkinter" },
     { name = "gdown" },
